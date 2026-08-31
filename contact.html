@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Baibhav Ranjan | B.Tech Computer Science &amp; AI</title>
+  <meta name="description" content="Get in touch with Baibhav Ranjan for software development internships, project collaboration in Web Dev, Java, Python, or AI/ML inquiries.">
+  <meta name="keywords" content="Contact Baibhav Ranjan, B.Tech CSE Internships, AI Collaboration, Web Development Inquiry">
+  <meta name="author" content="Baibhav Ranjan">
+  
+  <!-- Canonical Link -->
+  <link rel="canonical" href="https://baibhavranjan.dev/contact.html">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Contact Baibhav Ranjan | B.Tech Computer Science & AI">
+  <meta property="og:description" content="Accessible contact portal for project collaboration, software development internships, or networking with Baibhav Ranjan.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://baibhavranjan.dev/contact.html">
+  <meta property="og:image" content="assets/images/baibhav-ranjan.jpg">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+</head>
+<body>
+  <!-- Skip Link for Keyboard Navigation -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Header & Navigation Landmark -->
+  <header class="site-header" role="banner">
+    <div class="site-container header-inner">
+      <a href="index.html" class="brand-link" aria-label="Baibhav Ranjan Portfolio Home">
+        <span class="brand-icon" aria-hidden="true">BR</span> Baibhav Ranjan
+      </a>
+
+      <!-- Controls -->
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" aria-pressed="false">
+          <span aria-hidden="true">🌙</span>
+          <span class="theme-label">Switch to Dark Mode</span>
+        </button>
+
+        <button type="button" class="mobile-nav-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle Navigation Menu">
+          <span aria-hidden="true">☰ Menu</span>
+        </button>
+      </div>
+
+      <!-- Navigation Bar -->
+      <nav id="primary-navigation" aria-label="Main Navigation">
+        <ul class="nav-menu" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About &amp; Skills</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main id="main-content" tabindex="-1">
+    <div class="site-container">
+      
+      <!-- Page Header -->
+      <section aria-labelledby="contact-heading" style="text-align: center;">
+        <h1 id="contact-heading">Get in Touch with Baibhav</h1>
+        <p style="margin: 0 auto 1.5rem auto;">
+          Whether you want to discuss project collaborations in Web Development, Java Backend, or AI/ML, or are reaching out regarding software engineering internship opportunities, feel free to drop a message below.
+        </p>
+      </section>
+
+      <!-- Contact Form Container -->
+      <div class="contact-form-wrapper">
+        
+        <!-- Live Form Status Announcement Container for Screen Readers -->
+        <div id="form-status" role="status" aria-live="polite"></div>
+
+        <form id="contact-form" action="#" method="POST" novalidate aria-labelledby="contact-heading">
+          <fieldset style="border: none; padding: 0; margin: 0;">
+            <legend class="visually-hidden">Send a direct message to Baibhav Ranjan</legend>
+
+            <!-- Full Name Input -->
+            <div class="form-group">
+              <label for="name" class="form-label">
+                Full Name <span class="required-indicator" aria-hidden="true">*</span>
+                <span class="visually-hidden">(required)</span>
+              </label>
+              <input 
+                type="text" 
+                id="name" 
+                name="name" 
+                class="form-input" 
+                required 
+                aria-required="true"
+                aria-describedby="name-help"
+                autocomplete="name"
+                placeholder="e.g. Alex Smith"
+              >
+              <span id="name-help" class="form-help-text">Enter your first and last name.</span>
+            </div>
+
+            <!-- Email Input -->
+            <div class="form-group">
+              <label for="email" class="form-label">
+                Email Address <span class="required-indicator" aria-hidden="true">*</span>
+                <span class="visually-hidden">(required)</span>
+              </label>
+              <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                class="form-input" 
+                required 
+                aria-required="true"
+                aria-describedby="email-help"
+                autocomplete="email"
+                placeholder="e.g. alex@example.com"
+              >
+              <span id="email-help" class="form-help-text">We will never share your email address.</span>
+            </div>
+
+            <!-- Inquiry Subject Dropdown -->
+            <div class="form-group">
+              <label for="subject" class="form-label">
+                Inquiry Topic <span class="required-indicator" aria-hidden="true">*</span>
+                <span class="visually-hidden">(required)</span>
+              </label>
+              <select 
+                id="subject" 
+                name="subject" 
+                class="form-select" 
+                required 
+                aria-required="true"
+                aria-describedby="subject-help"
+              >
+                <option value="">-- Please Select a Topic --</option>
+                <option value="internship">Software Engineering / Development Internship</option>
+                <option value="project-collaboration">Web / Java / AI Project Collaboration</option>
+                <option value="networking">Technical Connection / Networking</option>
+                <option value="general">General Inquiry</option>
+              </select>
+              <span id="subject-help" class="form-help-text">Select the category that best fits your message.</span>
+            </div>
+
+            <!-- Message Textarea -->
+            <div class="form-group">
+              <label for="message" class="form-label">
+                Your Message <span class="required-indicator" aria-hidden="true">*</span>
+                <span class="visually-hidden">(required)</span>
+              </label>
+              <textarea 
+                id="message" 
+                name="message" 
+                class="form-textarea" 
+                rows="6" 
+                required 
+                aria-required="true"
+                aria-describedby="message-help"
+                placeholder="Please share details about your inquiry, internship role, or project collaboration..."
+              ></textarea>
+              <span id="message-help" class="form-help-text">Minimum length of 10 characters required.</span>
+            </div>
+
+            <!-- Form Submit Button -->
+            <div style="margin-top: 1.5rem;">
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                Send Message
+              </button>
+            </div>
+
+          </fieldset>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer Landmark -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="site-container footer-inner">
+      <p>&copy; 2026 Baibhav Ranjan. Built with Semantic HTML5 &amp; WCAG Accessibility Standards.</p>
+      <ul class="social-links" role="list">
+        <li>
+          <a href="https://github.com" class="social-link" target="_blank" rel="noopener noreferrer">
+            GitHub <span class="visually-hidden">(opens in new tab)</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://linkedin.com" class="social-link" target="_blank" rel="noopener noreferrer">
+            LinkedIn <span class="visually-hidden">(opens in new tab)</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/form-validation.js"></script>
+</body>
+</html>
